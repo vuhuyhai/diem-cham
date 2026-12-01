@@ -6573,3 +6573,63 @@
 [2026-11-30 07:27:19] Xong. 19 tin mới, tổng 330 tin (case 90, tin 150, thảo luận 90).
 [2026-11-30 07:27:19] Tin mới nổi bật:
 [2026-11-30 07:27:19]   · Tin tốt là AI có thể gọi tổng đài chăm sóc khách hàng thay bạn rồi; tin xấu là đầu dây bên kia cũng là AI.
+[2026-12-01 15:13:12] Bắt đầu quét 37 nguồn
+[2026-12-01 15:13:13]   CustomerThink: 20 tin
+[2026-12-01 15:13:13]   Shep Hyken · Customer Service Blog: 12 tin
+[2026-12-01 15:13:15]   Service Design Show: 10 tin
+[2026-12-01 15:13:15]   CMSWire: 25 tin
+[2026-12-01 15:13:15]   McKinsey Insights: 50 tin
+[2026-12-01 15:13:15]   UX Collective: 10 tin
+[2026-12-01 15:13:16]   Harvard Business Review: 100 tin
+[2026-12-01 15:13:16]   MarketingProfs: 100 tin
+[2026-12-01 15:13:17]   CXL: 100 tin
+[2026-12-01 15:13:17]   CX Today: 90 tin
+[2026-12-01 15:13:18]   Google News · service marketing: 41 tin
+[2026-12-01 15:13:18]   Google News · customer experience: 100 tin
+[2026-12-01 15:13:18]   Google News · customer success: 51 tin
+[2026-12-01 15:13:19]     bị chặn tốc độ (429), nghỉ 15s rồi thử lại
+[2026-12-01 15:13:34]   Google News · customer journey: 100 tin
+[2026-12-01 15:13:35]   Google News · service design: 100 tin
+[2026-12-01 15:13:35]   Google News · service recovery · service failure: 37 tin
+[2026-12-01 15:13:35]   Google News · customer delight · loyalty: 100 tin
+[2026-12-01 15:13:36]   Google News · servitization: 24 tin
+[2026-12-01 15:13:36]   Nielsen Norman Group: 20 tin
+[2026-12-01 15:13:36]   arXiv · customer experience: 20 tin
+[2026-12-01 15:13:37]   arXiv · service design · customer service: 20 tin
+[2026-12-01 15:13:37]   Google News VN · trải nghiệm khách hàng: 100 tin
+[2026-12-01 15:13:38]   Google News VN · chăm sóc & dịch vụ khách hàng: 40 tin
+[2026-12-01 15:13:38]   Google News VN · giữ chân khách hàng: 88 tin
+[2026-12-01 15:13:38]   Google News VN · chất lượng dịch vụ: 100 tin
+[2026-12-01 15:13:39]   Reddit · r/CustomerExperience: LỖI — HTTP 404
+[2026-12-01 15:13:59]     bị chặn tốc độ (429), nghỉ 25s rồi thử lại
+[2026-12-01 15:14:24]   Reddit · r/CustomerSuccess: LỖI — HTTP 404
+[2026-12-01 15:14:24]     bị chặn tốc độ (429), nghỉ 25s rồi thử lại
+[2026-12-01 15:14:49]     bị chặn tốc độ (429), nghỉ 50s rồi thử lại
+[2026-12-01 15:15:39]   Reddit · r/marketing: LỖI — HTTP 404
+[2026-12-01 15:15:39]     bị chặn tốc độ (429), nghỉ 25s rồi thử lại
+[2026-12-01 15:16:04]   Reddit · r/SaaS: LỖI — HTTP 404
+[2026-12-01 15:16:04]     bị chặn tốc độ (429), nghỉ 25s rồi thử lại
+[2026-12-01 15:16:29]     bị chặn tốc độ (429), nghỉ 50s rồi thử lại
+[2026-12-01 15:17:19]   Reddit · r/smallbusiness: LỖI — HTTP 404
+[2026-12-01 15:17:20]     bị chặn tốc độ (429), nghỉ 25s rồi thử lại
+[2026-12-01 15:17:45]     bị chặn tốc độ (429), nghỉ 50s rồi thử lại
+[2026-12-01 15:18:35]   Reddit · r/Entrepreneur: LỖI — HTTP 404
+[2026-12-01 15:18:35]     bị chặn tốc độ (429), nghỉ 25s rồi thử lại
+[2026-12-01 15:19:00]   Reddit · r/ProductManagement: LỖI — HTTP 404
+[2026-12-01 15:19:00]     bị chặn tốc độ (429), nghỉ 25s rồi thử lại
+[2026-12-01 15:19:25]     bị chặn tốc độ (429), nghỉ 50s rồi thử lại
+[2026-12-01 15:20:15]   Reddit · r/UXDesign: LỖI — HTTP 404
+[2026-12-01 15:20:16]   Hacker News · customer service: 6 tin
+[2026-12-01 15:20:16]   Hacker News · customer support: 6 tin
+[2026-12-01 15:20:16]   Hacker News · customer experience: đọc được nhưng không thấy tin nào
+[2026-12-01 15:20:17]   Hacker News · churn · retention · refund: đọc được nhưng không thấy tin nào
+[2026-12-01 15:20:17] Dịch qua hàm nền https://diem-cham.netlify.app/.netlify/functions/phan-tich. Còn 330 bài chưa dịch, lần này làm tối đa 60.
+[2026-12-01 15:22:32] Dừng bước dịch: 8 bài liên tiếp không xong. Lỗi cuối: api
+[2026-12-01 15:22:32]   Chưa đặt ANTHROPIC_API_KEY ở máy, mà hàm nền trên Netlify cũng chưa trả lời. Xem HUONG-DAN.md mục 5.
+[2026-12-01 15:22:32] SSR: đã chèn 30 tin tĩnh vào index.html.
+[2026-12-01 15:22:32] Xong. 61 tin mới, tổng 330 tin (case 90, tin 150, thảo luận 90).
+[2026-12-01 15:22:32] Tin mới nổi bật:
+[2026-12-01 15:22:32]   · Why the Missing Variable in Your AI ROI Is Customer Trust
+[2026-12-01 15:22:32]   · 83% of travel leaders prioritise customer experience, but only 36% feel tech-ready: Report
+[2026-12-01 15:22:32]   · Unsupervised Emotion Pattern Discovery in Long-Form Speech via Acoustic Clustering and Language Model Interpretation
+[2026-12-01 15:22:32]   · Chính thức công bố Vietnam CX Report 2027 - Báo cáo Trải nghiệm Khách hàng Việt Nam
