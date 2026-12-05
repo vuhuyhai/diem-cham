@@ -6751,3 +6751,64 @@
 [2026-12-04 00:44:31] Tin mới nổi bật:
 [2026-12-04 00:44:31]   · NJ Transit unveils new customer experience enhancements
 [2026-12-04 00:44:31]   · AI agents obscure advertisers’ view into customer journey data: report
+[2026-12-05 06:55:06] Bắt đầu quét 37 nguồn
+[2026-12-05 06:55:07]   CustomerThink: 20 tin
+[2026-12-05 06:55:07]   Shep Hyken · Customer Service Blog: 12 tin
+[2026-12-05 06:55:08]   Service Design Show: 10 tin
+[2026-12-05 06:55:09]   CMSWire: 25 tin
+[2026-12-05 06:55:09]   McKinsey Insights: 50 tin
+[2026-12-05 06:55:09]   UX Collective: 10 tin
+[2026-12-05 06:55:09]   Harvard Business Review: 100 tin
+[2026-12-05 06:55:10]   MarketingProfs: 100 tin
+[2026-12-05 06:55:10]   CXL: 100 tin
+[2026-12-05 06:55:11]   CX Today: 100 tin
+[2026-12-05 06:55:11]   Google News · service marketing: 100 tin
+[2026-12-05 06:55:12]   Google News · customer experience: 100 tin
+[2026-12-05 06:55:12]   Google News · customer success: 100 tin
+[2026-12-05 06:55:12]   Google News · customer journey: 100 tin
+[2026-12-05 06:55:13]   Google News · service design: 100 tin
+[2026-12-05 06:55:13]   Google News · service recovery · service failure: 100 tin
+[2026-12-05 06:55:14]   Google News · customer delight · loyalty: 100 tin
+[2026-12-05 06:55:14]   Google News · servitization: 46 tin
+[2026-12-05 06:55:14]   Nielsen Norman Group: 20 tin
+[2026-12-05 06:55:15]   arXiv · customer experience: 20 tin
+[2026-12-05 06:55:15]   arXiv · service design · customer service: 20 tin
+[2026-12-05 06:55:15]   Google News VN · trải nghiệm khách hàng: 100 tin
+[2026-12-05 06:55:16]   Google News VN · chăm sóc & dịch vụ khách hàng: 100 tin
+[2026-12-05 06:55:16]   Google News VN · giữ chân khách hàng: 92 tin
+[2026-12-05 06:55:17]   Google News VN · chất lượng dịch vụ: 100 tin
+[2026-12-05 06:55:17]   Reddit · r/CustomerExperience: LỖI — HTTP 404
+[2026-12-05 06:55:37]     bị chặn tốc độ (429), nghỉ 25s rồi thử lại
+[2026-12-05 06:56:02]   Reddit · r/CustomerSuccess: LỖI — HTTP 404
+[2026-12-05 06:56:02]     bị chặn tốc độ (429), nghỉ 25s rồi thử lại
+[2026-12-05 06:56:27]     bị chặn tốc độ (429), nghỉ 50s rồi thử lại
+[2026-12-05 06:57:17]   Reddit · r/marketing: LỖI — HTTP 404
+[2026-12-05 06:57:17]     bị chặn tốc độ (429), nghỉ 25s rồi thử lại
+[2026-12-05 06:57:42]     bị chặn tốc độ (429), nghỉ 50s rồi thử lại
+[2026-12-05 06:58:32]   Reddit · r/SaaS: LỖI — HTTP 404
+[2026-12-05 06:58:32]     bị chặn tốc độ (429), nghỉ 25s rồi thử lại
+[2026-12-05 06:58:57]     bị chặn tốc độ (429), nghỉ 50s rồi thử lại
+[2026-12-05 06:59:47]   Reddit · r/smallbusiness: LỖI — HTTP 404
+[2026-12-05 06:59:47]     bị chặn tốc độ (429), nghỉ 25s rồi thử lại
+[2026-12-05 07:00:12]   Reddit · r/Entrepreneur: LỖI — HTTP 404
+[2026-12-05 07:00:12]     bị chặn tốc độ (429), nghỉ 25s rồi thử lại
+[2026-12-05 07:00:37]     bị chặn tốc độ (429), nghỉ 50s rồi thử lại
+[2026-12-05 07:01:27]   Reddit · r/ProductManagement: LỖI — HTTP 404
+[2026-12-05 07:01:27]     bị chặn tốc độ (429), nghỉ 25s rồi thử lại
+[2026-12-05 07:01:52]     bị chặn tốc độ (429), nghỉ 50s rồi thử lại
+[2026-12-05 07:02:42]   Reddit · r/UXDesign: LỖI — HTTP 404
+[2026-12-05 07:02:43]   Hacker News · customer service: 6 tin
+[2026-12-05 07:02:44]   Hacker News · customer support: 6 tin
+[2026-12-05 07:02:45]   Hacker News · customer experience: đọc được nhưng không thấy tin nào
+[2026-12-05 07:02:45]   Hacker News · churn · retention · refund: đọc được nhưng không thấy tin nào
+[2026-12-05 07:02:45] Dịch qua hàm nền https://diem-cham.netlify.app/.netlify/functions/phan-tich. Còn 330 bài chưa dịch, lần này làm tối đa 60.
+[2026-12-05 07:04:58] Dừng bước dịch: 8 bài liên tiếp không xong. Lỗi cuối: api
+[2026-12-05 07:04:58]   Chưa đặt ANTHROPIC_API_KEY ở máy, mà hàm nền trên Netlify cũng chưa trả lời. Xem HUONG-DAN.md mục 5.
+[2026-12-05 07:04:58] SSR: đã chèn 30 tin tĩnh vào index.html.
+[2026-12-05 07:04:58] Xong. 50 tin mới, tổng 330 tin (case 90, tin 150, thảo luận 90).
+[2026-12-05 07:04:58] Tin mới nổi bật:
+[2026-12-05 07:04:58]   · New Typeform Report Reveals Five Ways Businesses Can Get Better Data From Real People
+[2026-12-05 07:04:58]   · New Study from Big Happy and Advertiser Perceptions Finds 90% of Advertisers Prioritize Consistent, High-Quality Creative Across Channels
+[2026-12-05 07:04:58]   · 72% of Consumers Want Banks to Disclose When They’re Interacting With AI, According to Alchemer Financial Services Study
+[2026-12-05 07:04:58]   · CalendarLink research delivers a 2027 wake-up call for marketers: webinar sign-ups are nearly twice as likely as conference-goers to miss events
+[2026-12-05 07:04:58]   · New LawVu Report: Enterprise Organizations Say Their AI Oversight Is Keeping Pace, While Fewer Than Half Could Prove It
