@@ -1,7 +1,7 @@
 {
- "capNhatLuc": "2026-12-24T05:42:45.850Z",
+ "capNhatLuc": "2026-12-25T05:28:33.214Z",
  "soTin": 330,
- "tinMoiLanNay": 39,
+ "tinMoiLanNay": 15,
  "theoNhom": {
   "case": 90,
   "tin": 150,
@@ -116,6 +116,28 @@
    "khoa": [
     "lessons",
     "saas"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "src": "UX Collective",
+   "hang": "Thiết kế dịch vụ",
+   "g": "case",
+   "imp": "cao",
+   "t": "Good enough for whom?",
+   "s": "We usually measure enough against our own constraints. The people using the work measure it against what they had before. The old window sill, halfway through stripping it before I replaced it. A few months ago, I replaced a window sill in our flat. I bought a saw and a sanding machine for the job. I spent hours on it, and by the end I was quite happy with it. It wasn’t perfect, but it was something I did, and it…",
+   "w": "Case study Service Marketing. Có tín hiệu bằng chứng: framework. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
+   "u": "https://uxdesign.cc/good-enough-for-whom-bdfeab70dd3a?source=rss----138adf9c44c---4",
+   "diem": 0,
+   "binhLuan": 0,
+   "tl": "",
+   "khongPT": false,
+   "khoa": [
+    "framework",
+    "customer feedback",
+    "metrics",
+    "feedback",
+    "quality"
    ]
   },
   {
@@ -1724,28 +1746,98 @@
    ]
   },
   {
-   "d": "2026-12-11",
-   "src": "UX Collective",
-   "hang": "Thiết kế dịch vụ",
-   "g": "case",
+   "d": "2026-12-25",
+   "src": "Báo Tiền Phong",
+   "hang": "Việt Nam",
+   "g": "tin",
    "imp": "vua",
-   "t": "Design, meet the lawyers",
-   "s": "Designers now have legal deliverables. DesignOps is best placed to own them, and to grow into RegOps. On 11 November 2026, the European Commission proposed the Digital Fairness Act . It would stop companies from designing websites and apps that trick or unfairly steer consumers. I recently argued that the interface is dissolving . Agents will build what users see and experience, and designers will shape meaning in…",
-   "w": "Case study Service Marketing. Liên quan tới touchpoint. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://uxdesign.cc/design-meet-the-lawyers-e4884ae1619b?source=rss----138adf9c44c---4",
+   "t": "DBV hợp tác cùng Sóc Đỏ, ứng dụng công nghệ nâng cao trải nghiệm khách hàng bảo hiểm",
+   "s": "",
+   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới trải nghiệm khách hàng. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOWVRMkkyNDdtR01zSVFsbjZaS3Y0aXh3OUt0S1UyZFExQjdpUkE4RjlGblVGeTEwYW9mbWhndjVNZnhFSGc4SmhIQlY4VlJrYWowYkFGNzFpaWZIa1hNNnRycDFkVktPMUFsVG1xMXpsUDlhNDZpU294cU82bkdlT3pJOFlQeFU3bzVya181ZGQ1cm5EeURBNnNFX2FpdVZUOGExamk3VjlkWDZ3c3hNcE9Cd0NJLXpFcy04Vg?oc=5",
    "diem": 0,
    "binhLuan": 0,
    "tl": "",
    "khongPT": false,
    "khoa": [
-    "touchpoint",
-    "automation",
-    "feedback",
-    "pricing",
-    "banking",
-    "insurance",
-    "operations",
-    "design thinking"
+    "trải nghiệm khách hàng",
+    "công nghệ"
+   ]
+  },
+  {
+   "d": "2026-12-25",
+   "src": "Vietnam.vn",
+   "hang": "Việt Nam",
+   "g": "tin",
+   "imp": "vua",
+   "t": "DBV hợp tác cùng Sóc Đỏ, ứng dụng công nghệ nâng cao trải nghiệm khách hàng bảo hiểm",
+   "s": "",
+   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới trải nghiệm khách hàng. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOejhtU1BrSmlSVG9sUTFrMnpQS2Nwd0x2Wkt2ZHRQR2Q5eFF3NnFXZ1VaZ3N5QzRTQWRMMldUMF81UzVfMGtjWXpsVmk0S1FTVFozWVF3aGhjUU5XcDQyLVE5YXRJSEM5T3RZeWxyLWxPa09qZEtVWlpRTjVtVm1KRzlPeVV3NmFqVTRWT3JDc05fMVc1OHc4Vm1IcENQZWQ5cTU0UXZkZXF5UQ?oc=5",
+   "diem": 0,
+   "binhLuan": 0,
+   "tl": "",
+   "khongPT": false,
+   "khoa": [
+    "trải nghiệm khách hàng",
+    "công nghệ"
+   ]
+  },
+  {
+   "d": "2026-12-25",
+   "src": "Báo Văn Hóa",
+   "hang": "Việt Nam",
+   "g": "tin",
+   "imp": "thap",
+   "t": "Saigon Morin nâng chất lượng dịch vụ từ môi trường không khói thuốc",
+   "s": "",
+   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới chất lượng dịch vụ. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZjlfT0QzbWFfZFAzeGdWaTkzQWZCZFVJVXU4Z2tlM0M0NXllckx3bXo4elloS3dYTlhFSmk5eTFVak8xV2NOVjRpZGZoaUtXOXhEZ1AzT0swQ2xpbTRKR3dsSC0tUm9lNU1ra18waTBBQzR3VDVBblJ4VGszT2dVNWpqWnZHQnFEcEFpdVVmWEE4YUtDckU0YQ?oc=5",
+   "diem": 0,
+   "binhLuan": 0,
+   "tl": "",
+   "khongPT": false,
+   "khoa": [
+    "chất lượng dịch vụ"
+   ]
+  },
+  {
+   "d": "2026-12-25",
+   "src": "Vietnam.vn",
+   "hang": "Việt Nam",
+   "g": "tin",
+   "imp": "thap",
+   "t": "Bảo đảm an toàn, chất lượng dịch vụ du lịch dịp tết 2027",
+   "s": "",
+   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới chất lượng dịch vụ. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPblFqNkxfMVhWXzN4MU1qQXBYWnVfOVJHOU5CNEs3SG02UGNZZjAyNzdPU0ZFS3F0YnJKOU5ET0k5NE5UNGNla2VONERXdzFEeFVRaFVqdTJjME9Ea0I1TTVYd1kwMjJhQUFYNXZVdWZCV1ktYlFldk9VMWM0UC1oUWRYX2g?oc=5",
+   "diem": 0,
+   "binhLuan": 0,
+   "tl": "",
+   "khongPT": false,
+   "khoa": [
+    "chất lượng dịch vụ"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "src": "Retail Customer Experience",
+   "hang": "Tổng hợp",
+   "g": "tin",
+   "imp": "vua",
+   "t": "Why retailers need to rethink frontline training and communications",
+   "s": "",
+   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer experience, frontline. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRldvYWE4MEotX1hlVXhucDhTeUl2ME5mT21GOWRFX2p5OHBDYnlmZks0dXRIanZvTDg4Y09jYWE2NXdFVUpuSkx0RG1YZ2hPVms1eG5EZTlIajlmVFZvTDFRR1VYc0M1R1Jzd2M5ZU9wZzVPd3kxLUdKU1Z3WGZoWUdaZHBkV3NMWWcybmF2VGprRTlhVEUyazZQRjVGZkdJS085ZFI5eXZpZXRYbmZ2TUN3WFZvdw?oc=5",
+   "diem": 0,
+   "binhLuan": 0,
+   "tl": "",
+   "khongPT": false,
+   "khoa": [
+    "customer experience",
+    "frontline",
+    "retail",
+    "training"
    ]
   },
   {
@@ -1782,6 +1874,153 @@
    "khongPT": false,
    "khoa": [
     "customer experience"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "src": "finchannel",
+   "hang": "Tổng hợp",
+   "g": "tin",
+   "imp": "thap",
+   "t": "The Hidden Financial Cost of Poor Customer Service",
+   "s": "",
+   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer service. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNekkwNWpRQlQ4dlJjX0JrbElkbHE2QmRVaWpILTV6S0UySFVKZ01fNFFLel9vRU1IV21FX083dW1tZ0luYWpVUEs1eGxGVm9Bek9vM3BtN2o2dTU3TUVaSnNlYUNsOUZDTGlrdUtYN05fMVZoOVRkYlRtSzNXNUhGODVwdkVFeU9FM2RiWHZQV01rYWtZWkdDc1p1b0NYZ1dXUzVCOG1TTWVFQUxvUzU0a01waWNMMEV1VllWUEJjZ2hFSmM0Ymw5Z2Iwc1M1a0haVlVWSHVBSDBOQ2F6dWc?oc=5",
+   "diem": 0,
+   "binhLuan": 0,
+   "tl": "",
+   "khongPT": false,
+   "khoa": [
+    "customer service"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "src": "Retail Customer Experience",
+   "hang": "Tổng hợp",
+   "g": "tin",
+   "imp": "vua",
+   "t": "Publix opening stores in 4 states",
+   "s": "",
+   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer experience. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaTJpSW02NTdKOUJqanlDcS1rT3BWRVRXWmtSLUlTd3hEZVRpdXpaOENlQm1XR1ZwVkxRWVZEOGQydGd1MmdxSWwwT2VzQ1FKYjRSNkxfWHBveUdCdHNBYWM3cUVyeHQzRmx4MGhFYTlMbFdnRV94ZGplWHRfQUI1LU1iQjFscUk?oc=5",
+   "diem": 0,
+   "binhLuan": 0,
+   "tl": "",
+   "khongPT": false,
+   "khoa": [
+    "customer experience",
+    "retail"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "src": "Retail Customer Experience",
+   "hang": "Tổng hợp",
+   "g": "tin",
+   "imp": "vua",
+   "t": "Why and how retailers need to boost employee safety strategies",
+   "s": "",
+   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer experience. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRnI0RGJ4SURQcThCY2p3Ul9jX21zbkozdjlxVTQxMnNUWmVURDJnUjBibVNHRUx6R1dLbHJTd0h2T0U2akxuN3B4Zm1KcVNVaE9ZSEtoM2hrS19YSGs4S0NNM1B2RTc1elRRNFMxNEhWNDJRQ2JxQlZjOWJYMkItdzN4UUhFbHJKU3ppanZnS1U1OTlxTnQtb0xMRno3MDY4WFFaOTQtaVNISWd0ejdTX0RoMA?oc=5",
+   "diem": 0,
+   "binhLuan": 0,
+   "tl": "",
+   "khongPT": false,
+   "khoa": [
+    "customer experience",
+    "retail"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "src": "Retail Customer Experience",
+   "hang": "Tổng hợp",
+   "g": "tin",
+   "imp": "vua",
+   "t": "Kroger taps former Walmart leader for chief merchant role",
+   "s": "",
+   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer experience. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWlc3TUczMmM1N18yODJIMG16SHg1dVN5NVFIQ0JraV82bTQ1dS1QZWtLb09vZ1R3d3d3dHR4Z0J1TW56dXlmVUl2STNXeml0X1RrM2VnbktTR3hNQ3VOVC0xdVlBY2YtSmlFX1RQOTFmN3hsTUotbVI0TlJiUGtubTVYaGdEOEhwaldKM3AtaTNrWVd1MUFOb0ZxMGtNR1pfbllPSE1BUQ?oc=5",
+   "diem": 0,
+   "binhLuan": 0,
+   "tl": "",
+   "khongPT": false,
+   "khoa": [
+    "customer experience",
+    "retail"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "src": "www.wam.ae",
+   "hang": "Tổng hợp",
+   "g": "tin",
+   "imp": "thap",
+   "t": "GPSSA customer satisfaction hits 92% as 26 Zero Bureaucracy initiatives take effect in 2026",
+   "s": "",
+   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer satisfaction. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUjZHRDRQNkZudk8tQThTdkpnQ3V6ZnJNUEhzQ0h4R1EtMXJGU3diVDZHbEtEVVl2cmU3VFlJcHFNNy1rbFhtY0FXYTZfMXh4N3dnc0lHdExCX08zVmEyOGdzcmpjLUUxRWxDYTBUc1VkM2xob0xOZXpfX3FBTmhMNEJ3SHE?oc=5",
+   "diem": 0,
+   "binhLuan": 0,
+   "tl": "",
+   "khongPT": false,
+   "khoa": [
+    "customer satisfaction"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "src": "Thuonghieucongluan.com.vn",
+   "hang": "Việt Nam",
+   "g": "tin",
+   "imp": "thap",
+   "t": "BIDV Contact Center: Từ “gọi nhiều” sang “gọi đúng”",
+   "s": "",
+   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới contact center. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcXhMajZycjJocHFNLVQ0LXRXRlBkSVp5M0ZYYXhleldsbmNpRFAzT2NROFRkSDRXeEdINmtjU3FlWExhdVRycGRJQS00cEtTZTZ0a0w3ZW92dzdIWC1TSFR1RndvaGcwcXJKVkpBVXZSekNkTF9nMHBiZFBXVWR4TnJnWEJJRlhCNzNldnF3eWs3bkZERFdrRw?oc=5",
+   "diem": 0,
+   "binhLuan": 0,
+   "tl": "",
+   "khongPT": false,
+   "khoa": [
+    "contact center"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "src": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
+   "hang": "Việt Nam",
+   "g": "tin",
+   "imp": "thap",
+   "t": "Phát huy hạ tầng, nâng cao chất lượng dịch vụ cảng quốc tế Lào - Việt",
+   "s": "",
+   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới chất lượng dịch vụ. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ2VZMTUtU2JydEhBZEpieVhFNDRrVWhUWlRpMnVyLVprUHQ3eU5RTXZSMnBBTE1aWU1UOUFQbzVJaEZIbE5KTDFvTHJCMFowZFAtWjNJTWRXRllRU2xOZ043elRkZnA0OEpYM3lQM29uamsyb3RDOGl5bDBEX1VTUGU2S1BZWmhVd3dNVGFSUHM5WDg5ZmQwek5OQ1gwdTJHNXR4Vw?oc=5",
+   "diem": 0,
+   "binhLuan": 0,
+   "tl": "",
+   "khongPT": false,
+   "khoa": [
+    "chất lượng dịch vụ"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "src": "Báo Nông nghiệp và Môi trường",
+   "hang": "Việt Nam",
+   "g": "tin",
+   "imp": "thap",
+   "t": "Điện lực Thanh Hóa tri ân khách hàng, nâng cao chất lượng dịch vụ",
+   "s": "",
+   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới chất lượng dịch vụ. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQWw5WHFWb0E5WE1pTEVtTGpxNTNJUWZVcG1nOU5qSzlHZXFlMGtrb29DNGozdEFhd00zUU5laGItMGVIMkMySUNzTHJSc1dmdkZUN2QyWHo5T3RaTHRZaTJqaDVWbmRtUmJlMlVTci1halFOQ2hiWU55U01MY2JldFhrQms5TldNUVJoNXlsRHh0bTZ2aElrSWkwVGVoejhMMWRnSGJkRTdub0do?oc=5",
+   "diem": 0,
+   "binhLuan": 0,
+   "tl": "",
+   "khongPT": false,
+   "khoa": [
+    "chất lượng dịch vụ"
    ]
   },
   {
@@ -1825,24 +2064,6 @@
   },
   {
    "d": "2026-12-23",
-   "src": "CX Dive",
-   "hang": "Tổng hợp",
-   "g": "tin",
-   "imp": "thap",
-   "t": "Customers expect AI to make experiences better, but their comfort has limits",
-   "s": "",
-   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới cx. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTEJNTVVSazJzc190ZGtzZ0hveXBSRWV6MXhhQzdIRmt1SGhTZUZjWkJRcTgzQUhOS0lwcWxPTDFhMHZjSjN3NEdJZm9QSnFtNzlRVXRkYXZqNjloanF5c0JMT1JIWnU4N2hEWmdqWG9ZYkppR3ZnV0tYMnJXUnVsbzFoY1M3c0QycF9ON0h3bG1yZDg5aU1qOXAyMFladzlDSVBuRlgzbDlZWW8yOXFXdkhSZFY?oc=5",
-   "diem": 0,
-   "binhLuan": 0,
-   "tl": "",
-   "khongPT": false,
-   "khoa": [
-    "cx"
-   ]
-  },
-  {
-   "d": "2026-12-23",
    "src": "Hospitality Net",
    "hang": "Tổng hợp",
    "g": "tin",
@@ -1862,21 +2083,20 @@
   },
   {
    "d": "2026-12-23",
-   "src": "Retail Customer Experience",
+   "src": "CX Dive",
    "hang": "Tổng hợp",
    "g": "tin",
-   "imp": "vua",
-   "t": "Amazon, Zipline team up on delivery strategy",
+   "imp": "thap",
+   "t": "Why businesses should reconsider blocking personal AI agents",
    "s": "",
-   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer experience. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM2RJX3VEX3ZkbE02aWFiSkd0MGMyU3ZmeG5panJzRFYyWnR5RzUwZ1dZaGJPSWFHSllkRXozci0xTkFiOGFXS3otR0g0Q2wzdEp3NFpuNnF5c090UEtPRzNPdjB5X0xIN0xBZUhudHM2OE1mUEhsb1lIUzdvQnpSVFE0QTlxTEczOUdOZzdHVVZ2Yno5?oc=5",
+   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới cx. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcHhMX01wUU9TOGtmeFk4RlBmWTBxWWk4Tnd2QWtuZHhERDJFVUx6S25TR2h0LTRVV3ZlRUpxXzFmYU9uZDB5UHFBVG03eWd5aXZqZllQdkszbUVzM2xrSE5lVGlXTWNrUkNxeVR0R1IzeG4xMkU2UmJoU1F1YkhfMzFDb0VoNm1oa3VJMVJ0Y3JxR1VYdzI1LUtXNGlvQmpCZjc0?oc=5",
    "diem": 0,
    "binhLuan": 0,
    "tl": "",
    "khongPT": false,
    "khoa": [
-    "customer experience",
-    "retail"
+    "cx"
    ]
   },
   {
@@ -1937,56 +2157,40 @@
   },
   {
    "d": "2026-12-23",
-   "src": "CX Dive",
+   "src": "Retail Customer Experience",
    "hang": "Tổng hợp",
    "g": "tin",
-   "imp": "thap",
-   "t": "Why businesses should reconsider blocking personal AI agents",
-   "s": "",
-   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới cx. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcHhMX01wUU9TOGtmeFk4RlBmWTBxWWk4Tnd2QWtuZHhERDJFVUx6S25TR2h0LTRVV3ZlRUpxXzFmYU9uZDB5UHFBVG03eWd5aXZqZllQdkszbUVzM2xrSE5lVGlXTWNrUkNxeVR0R1IzeG4xMkU2UmJoU1F1YkhfMzFDb0VoNm1oa3VJMVJ0Y3JxR1VYdzI1LUtXNGlvQmpCZjc0?oc=5",
-   "diem": 0,
-   "binhLuan": 0,
-   "tl": "",
-   "khongPT": false,
-   "khoa": [
-    "cx"
-   ]
-  },
-  {
-   "d": "2026-12-23",
-   "src": "Chain Store Age",
-   "hang": "Tổng hợp",
-   "g": "tin",
-   "imp": "thap",
-   "t": "Trader Joe's tops in customer satisfaction across industries",
-   "s": "",
-   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer satisfaction. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb3BZZS01OVpPOHRvSmMyOTZ2TWFIak5PMTVhNF92ZUFNSEFienVJRW5UVFdVcGI1U3lrbTZuNllfY25JSWlEWldwSmt2NVpSbHNzNnZvaFdfSjVOX2pTdUE2ZFJUWDFmM0VCRUM0WmhHbnpkNlg0QWhNdnJvX2xWNktwSUZ6c1BVMlE?oc=5",
-   "diem": 0,
-   "binhLuan": 0,
-   "tl": "",
-   "khongPT": false,
-   "khoa": [
-    "customer satisfaction"
-   ]
-  },
-  {
-   "d": "2026-12-23",
-   "src": "Zawya",
-   "hang": "Tổng hợp",
-   "g": "tin",
-   "imp": "thap",
-   "t": "Stc Group wins four awards for excellence in telecommunications customer experience at the Saudi Customer Experience Awards 2027",
+   "imp": "vua",
+   "t": "Amazon, Zipline team up on delivery strategy",
    "s": "",
    "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer experience. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOT01ZTGphM01JT0I5ZUdQMUx4ejBWMld4Sk9RN0VMZVJObkt3ZnVFTnF3SzBLVzN3V28xSW54cFh6OUE2NVFoVkYzUENIMFFIU1NBUTRmendEbWpBUEhYY0NMYTBHRFhURUZUaEhsQTFVeDJSUV9FMWdGNFRhS3FhTDcycUFaYUMtanhyd1NBZGVKaV8tT0FlU1QyeWM2MTMzLTRHRGZhUlAyS2ptS01QUGhhVktPRDg0cUJWMzdQbG5oS25UbklOUUVEemItNk01V1NYcWNIVG01bk1Kamw5S3dYWjJsWlUwdFhoRkR3NmRxeGJCQlRaNG5rSzlmckhsZUZjYmVhUzB6ZnpSSTRyM1dld2tNcDdhM0E?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM2RJX3VEX3ZkbE02aWFiSkd0MGMyU3ZmeG5panJzRFYyWnR5RzUwZ1dZaGJPSWFHSllkRXozci0xTkFiOGFXS3otR0g0Q2wzdEp3NFpuNnF5c090UEtPRzNPdjB5X0xIN0xBZUhudHM2OE1mUEhsb1lIUzdvQnpSVFE0QTlxTEczOUdOZzdHVVZ2Yno5?oc=5",
    "diem": 0,
    "binhLuan": 0,
    "tl": "",
    "khongPT": false,
    "khoa": [
-    "customer experience"
+    "customer experience",
+    "retail"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "src": "Retail Customer Experience",
+   "hang": "Tổng hợp",
+   "g": "tin",
+   "imp": "vua",
+   "t": "Ulta Beauty teams with NFL to serve as 1st beauty retail partner",
+   "s": "",
+   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer experience. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU3RQNXFRZTRPM2ZNVTIySUVzdkRNMmptWGpTQWdXSVBlUGk5R1gyZ01LTXZWaFRqb3ktS0xZUWlmS1RBYzNlOW1GZXp2Q2sxd0poajFMRy1iZnRpV2RwMFRyS0FScTA1NjJTdGNkTWlOMm1EU2VqeTQ0bE5Ma3Q4UlRWVlFKdDFfanpCcTdEa1hWLTY4MVA4WGIzYUxDamJPSkdDTWlDQmh1SFF1a0xLZQ?oc=5",
+   "diem": 0,
+   "binhLuan": 0,
+   "tl": "",
+   "khongPT": false,
+   "khoa": [
+    "customer experience",
+    "retail"
    ]
   },
   {
@@ -2027,14 +2231,14 @@
   },
   {
    "d": "2026-12-23",
-   "src": "Progressive Grocer",
+   "src": "Chain Store Age",
    "hang": "Tổng hợp",
    "g": "tin",
    "imp": "thap",
-   "t": "Trader Joe’s Tops 2026 Customer Satisfaction Rankings",
+   "t": "Trader Joe's tops in customer satisfaction across industries",
    "s": "",
    "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer satisfaction. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVzJNUWhhRVJtMWJxNVc1RnIyVnVMR2dlT2lMaEFJanh1YVRqTUtyLW9GUDE2Q3J4YkZ6SWZXQkYwOVR2RGI2ZGdJeGZESWhjbWt6R01aV3FZa2xYTGtHUm5HQmtwUFNqMkJnMDRnT2RrX1NwRjY3Y2U3Vllxa1RtZldJWm9oQ09ZOXc?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb3BZZS01OVpPOHRvSmMyOTZ2TWFIak5PMTVhNF92ZUFNSEFienVJRW5UVFdVcGI1U3lrbTZuNllfY25JSWlEWldwSmt2NVpSbHNzNnZvaFdfSjVOX2pTdUE2ZFJUWDFmM0VCRUM0WmhHbnpkNlg0QWhNdnJvX2xWNktwSUZ6c1BVMlE?oc=5",
    "diem": 0,
    "binhLuan": 0,
    "tl": "",
@@ -2064,20 +2268,22 @@
   },
   {
    "d": "2026-12-23",
-   "src": "وكالة الأنباء السعودية",
+   "src": "Fingerlakes1.com",
    "hang": "Tổng hợp",
    "g": "tin",
-   "imp": "thap",
-   "t": "stc Group Wins Four Awards for Excellence in Telecommunications Customer Experience at Saudi Customer Experience Awards 2027",
+   "imp": "cao",
+   "t": "Six Flags leads national study of gains in customer loyalty",
    "s": "",
-   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer experience. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9XTENUOHZfekx4amVrYjZnVDZMSWNua1FISkx0eXB0Yk00U0ZpWjVvbFlua0drNkcxWDU2SjZsT1E0Z0cxZDdyTm93?oc=5",
+   "w": "Tin ngành hoặc nghiên cứu mới. Có tín hiệu bằng chứng: study. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObURtRHk3UXExN1VPWlZNZlVqemZGWWxBX0xnYmRqWE9hNk10UXllT1UzZjZOLXFsajhqMjJZd0lzT3BqWGhaYWM5TUI1d0UzMkNGRkhNMzhkcjVfMk10OEZHekttWUVuNDc3RXhjY3dOZXd5akRfTlZzT1djX2llM2E0Y0NTay1BYVZyXzRYd0JtRFF1VUotYy1SS05RT0pLSmc?oc=5",
    "diem": 0,
    "binhLuan": 0,
    "tl": "",
    "khongPT": false,
    "khoa": [
-    "customer experience"
+    "study",
+    "customer loyalty",
+    "loyalty"
    ]
   },
   {
@@ -2095,26 +2301,6 @@
    "tl": "",
    "khongPT": false,
    "khoa": [
-    "customer loyalty",
-    "loyalty"
-   ]
-  },
-  {
-   "d": "2026-12-23",
-   "src": "Fingerlakes1.com",
-   "hang": "Tổng hợp",
-   "g": "tin",
-   "imp": "cao",
-   "t": "Six Flags leads national study of gains in customer loyalty",
-   "s": "",
-   "w": "Tin ngành hoặc nghiên cứu mới. Có tín hiệu bằng chứng: study. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObURtRHk3UXExN1VPWlZNZlVqemZGWWxBX0xnYmRqWE9hNk10UXllT1UzZjZOLXFsajhqMjJZd0lzT3BqWGhaYWM5TUI1d0UzMkNGRkhNMzhkcjVfMk10OEZHekttWUVuNDc3RXhjY3dOZXd5akRfTlZzT1djX2llM2E0Y0NTay1BYVZyXzRYd0JtRFF1VUotYy1SS05RT0pLSmc?oc=5",
-   "diem": 0,
-   "binhLuan": 0,
-   "tl": "",
-   "khongPT": false,
-   "khoa": [
-    "study",
     "customer loyalty",
     "loyalty"
    ]
@@ -2231,6 +2417,78 @@
   },
   {
    "d": "2026-12-23",
+   "src": "CX Dive",
+   "hang": "Tổng hợp",
+   "g": "tin",
+   "imp": "thap",
+   "t": "Customers expect AI to make experiences better, but their comfort has limits",
+   "s": "",
+   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới cx. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTEJNTVVSazJzc190ZGtzZ0hveXBSRWV6MXhhQzdIRmt1SGhTZUZjWkJRcTgzQUhOS0lwcWxPTDFhMHZjSjN3NEdJZm9QSnFtNzlRVXRkYXZqNjloanF5c0JMT1JIWnU4N2hEWmdqWG9ZYkppR3ZnV0tYMnJXUnVsbzFoY1M3c0QycF9ON0h3bG1yZDg5aU1qOXAyMFladzlDSVBuRlgzbDlZWW8yOXFXdkhSZFY?oc=5",
+   "diem": 0,
+   "binhLuan": 0,
+   "tl": "",
+   "khongPT": false,
+   "khoa": [
+    "cx"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "src": "Zawya",
+   "hang": "Tổng hợp",
+   "g": "tin",
+   "imp": "thap",
+   "t": "Stc Group wins four awards for excellence in telecommunications customer experience at the Saudi Customer Experience Awards 2027",
+   "s": "",
+   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer experience. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOT01ZTGphM01JT0I5ZUdQMUx4ejBWMld4Sk9RN0VMZVJObkt3ZnVFTnF3SzBLVzN3V28xSW54cFh6OUE2NVFoVkYzUENIMFFIU1NBUTRmendEbWpBUEhYY0NMYTBHRFhURUZUaEhsQTFVeDJSUV9FMWdGNFRhS3FhTDcycUFaYUMtanhyd1NBZGVKaV8tT0FlU1QyeWM2MTMzLTRHRGZhUlAyS2ptS01QUGhhVktPRDg0cUJWMzdQbG5oS25UbklOUUVEemItNk01V1NYcWNIVG01bk1Kamw5S3dYWjJsWlUwdFhoRkR3NmRxeGJCQlRaNG5rSzlmckhsZUZjYmVhUzB6ZnpSSTRyM1dld2tNcDdhM0E?oc=5",
+   "diem": 0,
+   "binhLuan": 0,
+   "tl": "",
+   "khongPT": false,
+   "khoa": [
+    "customer experience"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "src": "Progressive Grocer",
+   "hang": "Tổng hợp",
+   "g": "tin",
+   "imp": "thap",
+   "t": "Trader Joe’s Tops 2026 Customer Satisfaction Rankings",
+   "s": "",
+   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer satisfaction. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVzJNUWhhRVJtMWJxNVc1RnIyVnVMR2dlT2lMaEFJanh1YVRqTUtyLW9GUDE2Q3J4YkZ6SWZXQkYwOVR2RGI2ZGdJeGZESWhjbWt6R01aV3FZa2xYTGtHUm5HQmtwUFNqMkJnMDRnT2RrX1NwRjY3Y2U3Vllxa1RtZldJWm9oQ09ZOXc?oc=5",
+   "diem": 0,
+   "binhLuan": 0,
+   "tl": "",
+   "khongPT": false,
+   "khoa": [
+    "customer satisfaction"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "src": "وكالة الأنباء السعودية",
+   "hang": "Tổng hợp",
+   "g": "tin",
+   "imp": "thap",
+   "t": "stc Group Wins Four Awards for Excellence in Telecommunications Customer Experience at Saudi Customer Experience Awards 2027",
+   "s": "",
+   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer experience. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9XTENUOHZfekx4amVrYjZnVDZMSWNua1FISkx0eXB0Yk00U0ZpWjVvbFlua0drNkcxWDU2SjZsT1E0Z0cxZDdyTm93?oc=5",
+   "diem": 0,
+   "binhLuan": 0,
+   "tl": "",
+   "khongPT": false,
+   "khoa": [
+    "customer experience"
+   ]
+  },
+  {
+   "d": "2026-12-23",
    "src": "Australia",
    "hang": "Tổng hợp",
    "g": "tin",
@@ -2287,44 +2545,6 @@
    "khongPT": false,
    "khoa": [
     "customer experience"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "src": "Aviation Week",
-   "hang": "Tổng hợp",
-   "g": "tin",
-   "imp": "vua",
-   "t": "Yingling CEO Puts Customer Experience At Center Of Growth",
-   "s": "",
-   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer experience. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa2c5WHE0MFllSzhTV0hnUVJHVTVDRF9qbXk1MWFpV21JV2tyb1Z1SlYwWGM4QThiR0lubVdidHJVUnhzSUs4UlRFZHJZMmFWYmcyekxNQTFfa1JscmVGblpEeEV1a3VoMzF4cGdJZmZLYjZIV2xQSVcyZXhZWlAxck1XNXNnRkpvcDMydW9oTXRfbTFBanVqcjJDbFR5Y0NBWWJDa2w2bGRYdXdfV1VzZWNQOXpCS25kM2c?oc=5",
-   "diem": 0,
-   "binhLuan": 0,
-   "tl": "",
-   "khongPT": false,
-   "khoa": [
-    "customer experience",
-    "growth"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "src": "ATM Marketplace",
-   "hang": "Tổng hợp",
-   "g": "tin",
-   "imp": "vua",
-   "t": "Collections as a retention strategy: Rethinking the past due customer experience",
-   "s": "",
-   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer experience, retention. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRldjaW9sWXhGNlp4Y1BKRU1RbmdUUGJ0SFlBX3VMTzhjd3dnN2txY2ctUW51a09UQXhfbzlka2ozZFl0WG1UMHJ2ZTROdTV1QldMd2RJQ2laZ1R1VTVBOGgzYy1LZnA0eDdLNjAzLXdDWDNsemQ0U3JZenZNLTRaVjBwdzBld281eXU5a0tOVE9aU250aUd4ZlVodXRyMmxvRWJUNmF6LUlqb1VFbmg5UWZ0LTM2Ti11?oc=5",
-   "diem": 0,
-   "binhLuan": 0,
-   "tl": "",
-   "khongPT": false,
-   "khoa": [
-    "customer experience",
-    "retention"
    ]
   },
   {
@@ -2572,6 +2792,44 @@
   },
   {
    "d": "2026-12-22",
+   "src": "Aviation Week",
+   "hang": "Tổng hợp",
+   "g": "tin",
+   "imp": "vua",
+   "t": "Yingling CEO Puts Customer Experience At Center Of Growth",
+   "s": "",
+   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer experience. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa2c5WHE0MFllSzhTV0hnUVJHVTVDRF9qbXk1MWFpV21JV2tyb1Z1SlYwWGM4QThiR0lubVdidHJVUnhzSUs4UlRFZHJZMmFWYmcyekxNQTFfa1JscmVGblpEeEV1a3VoMzF4cGdJZmZLYjZIV2xQSVcyZXhZWlAxck1XNXNnRkpvcDMydW9oTXRfbTFBanVqcjJDbFR5Y0NBWWJDa2w2bGRYdXdfV1VzZWNQOXpCS25kM2c?oc=5",
+   "diem": 0,
+   "binhLuan": 0,
+   "tl": "",
+   "khongPT": false,
+   "khoa": [
+    "customer experience",
+    "growth"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "src": "ATM Marketplace",
+   "hang": "Tổng hợp",
+   "g": "tin",
+   "imp": "vua",
+   "t": "Collections as a retention strategy: Rethinking the past due customer experience",
+   "s": "",
+   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer experience, retention. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRldjaW9sWXhGNlp4Y1BKRU1RbmdUUGJ0SFlBX3VMTzhjd3dnN2txY2ctUW51a09UQXhfbzlka2ozZFl0WG1UMHJ2ZTROdTV1QldMd2RJQ2laZ1R1VTVBOGgzYy1LZnA0eDdLNjAzLXdDWDNsemQ0U3JZenZNLTRaVjBwdzBld281eXU5a0tOVE9aU250aUd4ZlVodXRyMmxvRWJUNmF6LUlqb1VFbmg5UWZ0LTM2Ti11?oc=5",
+   "diem": 0,
+   "binhLuan": 0,
+   "tl": "",
+   "khongPT": false,
+   "khoa": [
+    "customer experience",
+    "retention"
+   ]
+  },
+  {
+   "d": "2026-12-22",
    "src": "CX Dive",
    "hang": "Tổng hợp",
    "g": "tin",
@@ -2744,83 +3002,6 @@
   },
   {
    "d": "2026-12-21",
-   "src": "CX Dive",
-   "hang": "Tổng hợp",
-   "g": "tin",
-   "imp": "thap",
-   "t": "4 customer service predictions for 2027",
-   "s": "",
-   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer service, cx. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWWFMa2NCUkloQkdWT1NjWGUySXdxbEFKQjFqZFVBOUpPYkV2YWxGX0g4ZVBJWVpyalRaNjc2N2xkaHZ6ZlEyTGJlSDhQajNTQmJZdnlGckxuWjloS1hEZTk5ckpfU29kdzBlTlFNN2ZVYWJlT0RvMUpPcTd2Q1JHdWhlQzJGYkZDckNxTEdHdWs?oc=5",
-   "diem": 0,
-   "binhLuan": 0,
-   "tl": "",
-   "khongPT": false,
-   "khoa": [
-    "customer service",
-    "cx"
-   ]
-  },
-  {
-   "d": "2026-12-21",
-   "src": "Retail Customer Experience",
-   "hang": "Tổng hợp",
-   "g": "tin",
-   "imp": "vua",
-   "t": "Southwest prepping largest airline lounge in the Americas",
-   "s": "",
-   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer experience. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ1JhS2Rod053SUtVT29FbDgtWlVmVXhUX2s0V0loYlZUTDVPUl9BVzU0MHpLczVtcHRzU3lacFlWWkpNTFlQU3hrcENfX0w0NXdFRWZSNWNvVXZoTDZ2ZGlXaXU5OGx4MFlJZ2JUeWdIcW5tbVdiVzJZOFk4RnB6YUhXZFg0RWdmZ1dvRG9KQ2dMWDRrVDZvbjNNMHZCYXJ3am9LVV93cw?oc=5",
-   "diem": 0,
-   "binhLuan": 0,
-   "tl": "",
-   "khongPT": false,
-   "khoa": [
-    "customer experience",
-    "retail",
-    "airline"
-   ]
-  },
-  {
-   "d": "2026-12-21",
-   "src": "Retail Customer Experience",
-   "hang": "Tổng hợp",
-   "g": "tin",
-   "imp": "vua",
-   "t": "Best Buy launches experiential shopping spaces",
-   "s": "",
-   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer experience. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOT192UzAteHFoRXM2OXg5UVNzRDFoOEhUb2lzYWlrYnhueWU1YlVQTWxUY1E4aXZtZXRRSkJNTEc5cDIxRjVMcm5NaExHeWlCazIzb3BGdVp6aDBYaU5RaU9HQy1jYW5kd0JUR3QwYUtQdFdwZmpFb3dVVDJmZF9rQ0hvTlBqR2J6MXhUNGN1dGZUUEZxY3VLaA?oc=5",
-   "diem": 0,
-   "binhLuan": 0,
-   "tl": "",
-   "khongPT": false,
-   "khoa": [
-    "customer experience",
-    "retail"
-   ]
-  },
-  {
-   "d": "2026-12-21",
-   "src": "Retail Customer Experience",
-   "hang": "Tổng hợp",
-   "g": "tin",
-   "imp": "vua",
-   "t": "AI shopping impact advances from finding deals to closing deals",
-   "s": "",
-   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer experience. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMk5GTmctaEV2VmJ3WFlLWllWcUhVaElIdDNXTHM0SEoxZl9qQjZmLTBHM2dNQzB5NWpHbWtxTFRqU3RDODdxOG5DcjlHYVFWenU0VXgwcXlXLVhocjhDUWtYZGIxcDZrSElmSGNKNnFJSE40RC0tOEpQX0xza0ZyVGhHWTRCd2VEUFdGYi1OWlJ4eWwzYzUyMmlEWGd3R1g3eVVFdmVuVlhWSXBPOXQw?oc=5",
-   "diem": 0,
-   "binhLuan": 0,
-   "tl": "",
-   "khongPT": false,
-   "khoa": [
-    "customer experience",
-    "retail"
-   ]
-  },
-  {
-   "d": "2026-12-21",
    "src": "CMSWire",
    "hang": "Tổng hợp",
    "g": "tin",
@@ -2835,25 +3016,6 @@
    "khongPT": false,
    "khoa": [
     "customer service"
-   ]
-  },
-  {
-   "d": "2026-12-21",
-   "src": "DQ",
-   "hang": "Tổng hợp",
-   "g": "tin",
-   "imp": "vua",
-   "t": "Customer experience in India is becoming a question of trust, not price",
-   "s": "",
-   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer experience. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObWtaN3NqeVlPckFiaDhDYUVGZmFtT3J5SzA0VlM5RXh0UjBUc1ZBajY4YWR3R0NwZ0IxRHpaYUYyV2hSYUxhMHhkQUoxeW5TdDlkNWstc2wzb1U0ekVXOEl3TVZxM09LdWZMNVVHZlR2SFNsNGdKV29zZDJWYXRlQXFKRmRTT2Q4eGJXN1pYWnBfQdIBkgFBVV95cUxObWtaN3NqeVlPckFiaDhDYUVGZmFtT3J5SzA0VlM5RXh0UjBUc1ZBajY4YWR3R0NwZ0IxRHpaYUYyV2hSYUxhMHhkQUoxeW5TdDlkNWstc2wzb1U0ekVXOEl3TVZxM09LdWZMNVVHZlR2SFNsNGdKV29zZDJWYXRlQXFKRmRTT2Q4eGJXN1pYWnBfQQ?oc=5",
-   "diem": 0,
-   "binhLuan": 0,
-   "tl": "",
-   "khongPT": false,
-   "khoa": [
-    "customer experience",
-    "trust"
    ]
   },
   {
@@ -3036,6 +3198,102 @@
    "khongPT": false,
    "khoa": [
     "chất lượng dịch vụ"
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "src": "CX Dive",
+   "hang": "Tổng hợp",
+   "g": "tin",
+   "imp": "thap",
+   "t": "4 customer service predictions for 2027",
+   "s": "",
+   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer service, cx. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWWFMa2NCUkloQkdWT1NjWGUySXdxbEFKQjFqZFVBOUpPYkV2YWxGX0g4ZVBJWVpyalRaNjc2N2xkaHZ6ZlEyTGJlSDhQajNTQmJZdnlGckxuWjloS1hEZTk5ckpfU29kdzBlTlFNN2ZVYWJlT0RvMUpPcTd2Q1JHdWhlQzJGYkZDckNxTEdHdWs?oc=5",
+   "diem": 0,
+   "binhLuan": 0,
+   "tl": "",
+   "khongPT": false,
+   "khoa": [
+    "customer service",
+    "cx"
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "src": "Retail Customer Experience",
+   "hang": "Tổng hợp",
+   "g": "tin",
+   "imp": "vua",
+   "t": "Southwest prepping largest airline lounge in the Americas",
+   "s": "",
+   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer experience. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ1JhS2Rod053SUtVT29FbDgtWlVmVXhUX2s0V0loYlZUTDVPUl9BVzU0MHpLczVtcHRzU3lacFlWWkpNTFlQU3hrcENfX0w0NXdFRWZSNWNvVXZoTDZ2ZGlXaXU5OGx4MFlJZ2JUeWdIcW5tbVdiVzJZOFk4RnB6YUhXZFg0RWdmZ1dvRG9KQ2dMWDRrVDZvbjNNMHZCYXJ3am9LVV93cw?oc=5",
+   "diem": 0,
+   "binhLuan": 0,
+   "tl": "",
+   "khongPT": false,
+   "khoa": [
+    "customer experience",
+    "retail",
+    "airline"
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "src": "Retail Customer Experience",
+   "hang": "Tổng hợp",
+   "g": "tin",
+   "imp": "vua",
+   "t": "Best Buy launches experiential shopping spaces",
+   "s": "",
+   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer experience. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOT192UzAteHFoRXM2OXg5UVNzRDFoOEhUb2lzYWlrYnhueWU1YlVQTWxUY1E4aXZtZXRRSkJNTEc5cDIxRjVMcm5NaExHeWlCazIzb3BGdVp6aDBYaU5RaU9HQy1jYW5kd0JUR3QwYUtQdFdwZmpFb3dVVDJmZF9rQ0hvTlBqR2J6MXhUNGN1dGZUUEZxY3VLaA?oc=5",
+   "diem": 0,
+   "binhLuan": 0,
+   "tl": "",
+   "khongPT": false,
+   "khoa": [
+    "customer experience",
+    "retail"
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "src": "Retail Customer Experience",
+   "hang": "Tổng hợp",
+   "g": "tin",
+   "imp": "vua",
+   "t": "AI shopping impact advances from finding deals to closing deals",
+   "s": "",
+   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer experience. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMk5GTmctaEV2VmJ3WFlLWllWcUhVaElIdDNXTHM0SEoxZl9qQjZmLTBHM2dNQzB5NWpHbWtxTFRqU3RDODdxOG5DcjlHYVFWenU0VXgwcXlXLVhocjhDUWtYZGIxcDZrSElmSGNKNnFJSE40RC0tOEpQX0xza0ZyVGhHWTRCd2VEUFdGYi1OWlJ4eWwzYzUyMmlEWGd3R1g3eVVFdmVuVlhWSXBPOXQw?oc=5",
+   "diem": 0,
+   "binhLuan": 0,
+   "tl": "",
+   "khongPT": false,
+   "khoa": [
+    "customer experience",
+    "retail"
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "src": "DQ",
+   "hang": "Tổng hợp",
+   "g": "tin",
+   "imp": "vua",
+   "t": "Customer experience in India is becoming a question of trust, not price",
+   "s": "",
+   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer experience. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObWtaN3NqeVlPckFiaDhDYUVGZmFtT3J5SzA0VlM5RXh0UjBUc1ZBajY4YWR3R0NwZ0IxRHpaYUYyV2hSYUxhMHhkQUoxeW5TdDlkNWstc2wzb1U0ekVXOEl3TVZxM09LdWZMNVVHZlR2SFNsNGdKV29zZDJWYXRlQXFKRmRTT2Q4eGJXN1pYWnBfQdIBkgFBVV95cUxObWtaN3NqeVlPckFiaDhDYUVGZmFtT3J5SzA0VlM5RXh0UjBUc1ZBajY4YWR3R0NwZ0IxRHpaYUYyV2hSYUxhMHhkQUoxeW5TdDlkNWstc2wzb1U0ekVXOEl3TVZxM09LdWZMNVVHZlR2SFNsNGdKV29zZDJWYXRlQXFKRmRTT2Q4eGJXN1pYWnBfQQ?oc=5",
+   "diem": 0,
+   "binhLuan": 0,
+   "tl": "",
+   "khongPT": false,
+   "khoa": [
+    "customer experience",
+    "trust"
    ]
   },
   {
@@ -3264,44 +3522,6 @@
   },
   {
    "d": "2026-12-20",
-   "src": "Retailbiz",
-   "hang": "Tổng hợp",
-   "g": "tin",
-   "imp": "thap",
-   "t": "WEB ONLY InMoment launches new CX capabilities_Seamless Integration For Enhanced Customer Journey Insights",
-   "s": "",
-   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer journey, cx. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOTk5ISi1BeXNmUGxyd2xHMkM2N1dYLTdndi03cDNhRTdZa2pWbUpLTTcwVFBYaVN1ZDBsbmtEb3o4cHBVMUQ4dl80Skxyd001Q2NnbU5GSUZDOWduYkJ4QWI4WkJORGhfWmJmNGFTS21BTXgxZ0c4RmxYMWUwQTlQOHY4OS1LbUh0cWVIUHFQUlE1Uks1Ujh2NHZZek5ZenJPc3FWem1leUw1Zi1PeG9PVFl6aUdhN3BVZkdqeWRJd2ZOZEQ3WTJJbTBQajhVSUYzUjBpdEJ4RlBKV3paZ0hxTDVmb0t6Ry1HZldabWplM3c4QU9HQWJuUVpFM1E5czgyVTNFeHBuOHlxM19VRmlfZHhpQXVHN2FGM1Y0ZTN1Nkp5Z2NneXV3TzVza3R3LTc4TWE0RU1va01DcnlCYW1BLVpQR1EzYjV1WjFnSWxiWHU2NTZfOEdVcllrbw?oc=5",
-   "diem": 0,
-   "binhLuan": 0,
-   "tl": "",
-   "khongPT": false,
-   "khoa": [
-    "customer journey",
-    "cx"
-   ]
-  },
-  {
-   "d": "2026-12-20",
-   "src": "Retailbiz",
-   "hang": "Tổng hợp",
-   "g": "tin",
-   "imp": "vua",
-   "t": "WEB ONLY SAP Emarsys How retailers can retain customer loyalty as spending shifts",
-   "s": "",
-   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer loyalty. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNRVlCUE9HRVRsMlZ5VHBGbzBKck4wVWFMTEp4clUxeU10c0Y2cUVTejZhbm5nN3EyRkJ3UWhGc2NaLXhSVWJGY1lMNFlUanJiSDZoQTI4UkNDdVNTbWRFOGYzRVpDakNpa3lBZW12ZldNcVZwUFM3TEhybUI5N1dvWXNMeVpTUUk4QjNfcHFGaU0xUUZFMkthUGRaaG1XeXVaMkpJY2hpY3REVFBQczYzVWhIbHpnTVlfMzlPc0g0VVVfcEpSall0RzZ4YmxJb09BMmlKVUJuQ1FfZmFXZE1BeVhtNDNBTXRKRDZzVHV6VmdPbmR6RnJ2bVhsYUhvU0lsdEVnWEZfSzZld1h4REVOYWNsVXNqTVJUUGNiaUNxUXRCVFYwNDVUUXhPaHptb2lrS3B1Ug?oc=5",
-   "diem": 0,
-   "binhLuan": 0,
-   "tl": "",
-   "khongPT": false,
-   "khoa": [
-    "customer loyalty",
-    "loyalty"
-   ]
-  },
-  {
-   "d": "2026-12-20",
    "src": "Tạp chí Doanh nghiệp và Hội nhập",
    "hang": "Việt Nam",
    "g": "tin",
@@ -3338,14 +3558,14 @@
   },
   {
    "d": "2026-12-20",
-   "src": "Báo Công Luận",
+   "src": "Vietnam+ (VietnamPlus)",
    "hang": "Việt Nam",
    "g": "tin",
    "imp": "thap",
-   "t": "Tăng cường bảo đảm an toàn, chất lượng dịch vụ du lịch dịp Tết 2027",
+   "t": "Nâng cao chất lượng dịch vụ y tế - Ứng dụng thiết thực của AI đối với Việt Nam",
    "s": "",
    "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới chất lượng dịch vụ. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOamJkQXUzNHpfVkNFSjlmbHU5ZjBfMTlvamlrelAzeUFhaDhUaHNRT0luQmJjbmZlY2ZZQ3JiRVBVZWlORkZlWVY0WF9kaEo5X3Q4Q3FnWmRtQUJtRmNKSDlfVkRBYjhQWU1Dbm5rekJGNEZxajhUTUNoVTkzQ0F5cEkzU0Z1NFB3SDJQTXhwenNWcTZPTXhEbm85d3FsQjlFeGs5Ug?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYW5YVlZrWDZYZzRyS2N4emx4QXZqUEZ4TTg0OF9Mc3FEZ1dkQVQxZzFZOWlKUHJsckNhalVqY2xKQmR4SXplWmh6N3A4eGZsUzVFSEtpYlhKQ1N3dEItVTUyRE93QlJOenJXSFhoUGRZa3lSV0xtajgzTDlCN1JnWjg1NUlJMzY2YkRBLU5xZFhERUx4QTVLRW4tbHBlYzJYMi1DZnpoVkp5cDJodTRETXpwUEhUSDVWaVZR?oc=5",
    "diem": 0,
    "binhLuan": 0,
    "tl": "",
@@ -3356,14 +3576,14 @@
   },
   {
    "d": "2026-12-20",
-   "src": "Vietnam+ (VietnamPlus)",
+   "src": "Báo Công Luận",
    "hang": "Việt Nam",
    "g": "tin",
    "imp": "thap",
-   "t": "Nâng cao chất lượng dịch vụ y tế - Ứng dụng thiết thực của AI đối với Việt Nam",
+   "t": "Tăng cường bảo đảm an toàn, chất lượng dịch vụ du lịch dịp Tết 2027",
    "s": "",
    "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới chất lượng dịch vụ. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYW5YVlZrWDZYZzRyS2N4emx4QXZqUEZ4TTg0OF9Mc3FEZ1dkQVQxZzFZOWlKUHJsckNhalVqY2xKQmR4SXplWmh6N3A4eGZsUzVFSEtpYlhKQ1N3dEItVTUyRE93QlJOenJXSFhoUGRZa3lSV0xtajgzTDlCN1JnWjg1NUlJMzY2YkRBLU5xZFhERUx4QTVLRW4tbHBlYzJYMi1DZnpoVkp5cDJodTRETXpwUEhUSDVWaVZR?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOamJkQXUzNHpfVkNFSjlmbHU5ZjBfMTlvamlrelAzeUFhaDhUaHNRT0luQmJjbmZlY2ZZQ3JiRVBVZWlORkZlWVY0WF9kaEo5X3Q4Q3FnWmRtQUJtRmNKSDlfVkRBYjhQWU1Dbm5rekJGNEZxajhUTUNoVTkzQ0F5cEkzU0Z1NFB3SDJQTXhwenNWcTZPTXhEbm85d3FsQjlFeGs5Ug?oc=5",
    "diem": 0,
    "binhLuan": 0,
    "tl": "",
@@ -3388,6 +3608,44 @@
    "khongPT": false,
    "khoa": [
     "chất lượng dịch vụ"
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "src": "Retailbiz",
+   "hang": "Tổng hợp",
+   "g": "tin",
+   "imp": "thap",
+   "t": "WEB ONLY InMoment launches new CX capabilities_Seamless Integration For Enhanced Customer Journey Insights",
+   "s": "",
+   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer journey, cx. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOTk5ISi1BeXNmUGxyd2xHMkM2N1dYLTdndi03cDNhRTdZa2pWbUpLTTcwVFBYaVN1ZDBsbmtEb3o4cHBVMUQ4dl80Skxyd001Q2NnbU5GSUZDOWduYkJ4QWI4WkJORGhfWmJmNGFTS21BTXgxZ0c4RmxYMWUwQTlQOHY4OS1LbUh0cWVIUHFQUlE1Uks1Ujh2NHZZek5ZenJPc3FWem1leUw1Zi1PeG9PVFl6aUdhN3BVZkdqeWRJd2ZOZEQ3WTJJbTBQajhVSUYzUjBpdEJ4RlBKV3paZ0hxTDVmb0t6Ry1HZldabWplM3c4QU9HQWJuUVpFM1E5czgyVTNFeHBuOHlxM19VRmlfZHhpQXVHN2FGM1Y0ZTN1Nkp5Z2NneXV3TzVza3R3LTc4TWE0RU1va01DcnlCYW1BLVpQR1EzYjV1WjFnSWxiWHU2NTZfOEdVcllrbw?oc=5",
+   "diem": 0,
+   "binhLuan": 0,
+   "tl": "",
+   "khongPT": false,
+   "khoa": [
+    "customer journey",
+    "cx"
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "src": "Retailbiz",
+   "hang": "Tổng hợp",
+   "g": "tin",
+   "imp": "vua",
+   "t": "WEB ONLY SAP Emarsys How retailers can retain customer loyalty as spending shifts",
+   "s": "",
+   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer loyalty. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNRVlCUE9HRVRsMlZ5VHBGbzBKck4wVWFMTEp4clUxeU10c0Y2cUVTejZhbm5nN3EyRkJ3UWhGc2NaLXhSVWJGY1lMNFlUanJiSDZoQTI4UkNDdVNTbWRFOGYzRVpDakNpa3lBZW12ZldNcVZwUFM3TEhybUI5N1dvWXNMeVpTUUk4QjNfcHFGaU0xUUZFMkthUGRaaG1XeXVaMkpJY2hpY3REVFBQczYzVWhIbHpnTVlfMzlPc0g0VVVfcEpSall0RzZ4YmxJb09BMmlKVUJuQ1FfZmFXZE1BeVhtNDNBTXRKRDZzVHV6VmdPbmR6RnJ2bVhsYUhvU0lsdEVnWEZfSzZld1h4REVOYWNsVXNqTVJUUGNiaUNxUXRCVFYwNDVUUXhPaHptb2lrS3B1Ug?oc=5",
+   "diem": 0,
+   "binhLuan": 0,
+   "tl": "",
+   "khongPT": false,
+   "khoa": [
+    "customer loyalty",
+    "loyalty"
    ]
   },
   {
@@ -3447,43 +3705,6 @@
   },
   {
    "d": "2026-12-19",
-   "src": "Startup Stash",
-   "hang": "Tổng hợp",
-   "g": "tin",
-   "imp": "thap",
-   "t": "Your Customer Success Team May Be Covering For an Onboarding Problem in Your Product",
-   "s": "",
-   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer success, onboarding. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbXNsODl0RlBIaVlzb0V2RHl1N2hlTzlzcVFycVF5VTNnY3ktWldRanc0b0F2SkEwbXFfRW9ZdmFiRlBiTmd2ZF9lcG5kWW5BZEs5OW9vZ2tpYThEZEQ1NmJ4bTlucnQ1TWl3Y3lkNDNGSHFNYU9KSW5BVmJlRHR2QXpNX1Qwd0lYdGI3MGJleHBUTjRqNndsampwUEhseU1lTXROdGV2RGtmazJnUDR3X0REMHNrOTg4QzV3eVdrdnZZQ3FTYUE?oc=5",
-   "diem": 0,
-   "binhLuan": 0,
-   "tl": "",
-   "khongPT": false,
-   "khoa": [
-    "customer success",
-    "onboarding"
-   ]
-  },
-  {
-   "d": "2026-12-19",
-   "src": "Barchart.com",
-   "hang": "Tổng hợp",
-   "g": "tin",
-   "imp": "thap",
-   "t": "Custify’s Customer Success Platform Adds Autonomous AI Agents and CustifyAI to Every Account",
-   "s": "",
-   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer success. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYkhVVGozRHZ5TlJNNnVuZndtWEgxN3ZRN1hYaDlLVVJDVWpwM3BISjNYUUtlQ3FabjN6N29rejJMN2xVZ2hPNFlHU3hiV0dvbkREUEJMSHBkYXdzek4tUFlsWkNuSFJCWXloS2VRdlZUWjZoV183Rk9pQXpjYzRVWnJuVTV3TUUxM2NSTEVsYnZaVWV4cXQxTFNPQkpvVnJfZ2ZndGVPeXVqdmxqWG5TdFlESTRtOUo2YjBhY29rWGcyWENjY1JyUVd5Vk1VMnZHWVRRMDB3?oc=5",
-   "diem": 0,
-   "binhLuan": 0,
-   "tl": "",
-   "khongPT": false,
-   "khoa": [
-    "customer success"
-   ]
-  },
-  {
-   "d": "2026-12-19",
    "src": "PA TIMES Online",
    "hang": "Tổng hợp",
    "g": "tin",
@@ -3518,6 +3739,25 @@
   },
   {
    "d": "2026-12-19",
+   "src": "CafeF",
+   "hang": "Việt Nam",
+   "g": "tin",
+   "imp": "vua",
+   "t": "Jotun được vinh danh \"Thương hiệu Uy tín Hàng đầu Châu Á về Trải nghiệm Khách hàng 2026\"",
+   "s": "",
+   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới trải nghiệm khách hàng. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVDJ6TGdRT2dnaDdNLUFCa1hTenhkdFVpY016YmJ3YlhUbTFrUTRMdFNDemdhMmx2ZVBqcDAyam5mY0ZZOWpqVllQaUJEZEtMVG42UXNuMk1CSkt5NU9vbnhoOUdjQVQxOUNjOE9qRXl6a08xQlFDaTduWlduQ091alZqTkhtalc5UHdDOTFXSUJNeVBoVzFMUklRY3R5U2FZcUNieEQxMUhfYTVVRWxRYmkweXdZTUplRlZwY1E3blBXLU9X?oc=5",
+   "diem": 0,
+   "binhLuan": 0,
+   "tl": "",
+   "khongPT": false,
+   "khoa": [
+    "trải nghiệm khách hàng",
+    "thương hiệu"
+   ]
+  },
+  {
+   "d": "2026-12-19",
    "src": "Sở hữu Trí tuệ và Sáng tạo",
    "hang": "Việt Nam",
    "g": "tin",
@@ -3532,6 +3772,43 @@
    "khongPT": false,
    "khoa": [
     "chất lượng dịch vụ"
+   ]
+  },
+  {
+   "d": "2026-12-19",
+   "src": "Startup Stash",
+   "hang": "Tổng hợp",
+   "g": "tin",
+   "imp": "thap",
+   "t": "Your Customer Success Team May Be Covering For an Onboarding Problem in Your Product",
+   "s": "",
+   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer success, onboarding. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbXNsODl0RlBIaVlzb0V2RHl1N2hlTzlzcVFycVF5VTNnY3ktWldRanc0b0F2SkEwbXFfRW9ZdmFiRlBiTmd2ZF9lcG5kWW5BZEs5OW9vZ2tpYThEZEQ1NmJ4bTlucnQ1TWl3Y3lkNDNGSHFNYU9KSW5BVmJlRHR2QXpNX1Qwd0lYdGI3MGJleHBUTjRqNndsampwUEhseU1lTXROdGV2RGtmazJnUDR3X0REMHNrOTg4QzV3eVdrdnZZQ3FTYUE?oc=5",
+   "diem": 0,
+   "binhLuan": 0,
+   "tl": "",
+   "khongPT": false,
+   "khoa": [
+    "customer success",
+    "onboarding"
+   ]
+  },
+  {
+   "d": "2026-12-19",
+   "src": "Barchart.com",
+   "hang": "Tổng hợp",
+   "g": "tin",
+   "imp": "thap",
+   "t": "Custify’s Customer Success Platform Adds Autonomous AI Agents and CustifyAI to Every Account",
+   "s": "",
+   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer success. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYkhVVGozRHZ5TlJNNnVuZndtWEgxN3ZRN1hYaDlLVVJDVWpwM3BISjNYUUtlQ3FabjN6N29rejJMN2xVZ2hPNFlHU3hiV0dvbkREUEJMSHBkYXdzek4tUFlsWkNuSFJCWXloS2VRdlZUWjZoV183Rk9pQXpjYzRVWnJuVTV3TUUxM2NSTEVsYnZaVWV4cXQxTFNPQkpvVnJfZ2ZndGVPeXVqdmxqWG5TdFlESTRtOUo2YjBhY29rWGcyWENjY1JyUVd5Vk1VMnZHWVRRMDB3?oc=5",
+   "diem": 0,
+   "binhLuan": 0,
+   "tl": "",
+   "khongPT": false,
+   "khoa": [
+    "customer success"
    ]
   },
   {
@@ -3606,25 +3883,6 @@
    "khoa": [
     "customer loyalty",
     "loyalty"
-   ]
-  },
-  {
-   "d": "2026-12-19",
-   "src": "CafeF",
-   "hang": "Việt Nam",
-   "g": "tin",
-   "imp": "vua",
-   "t": "Jotun được vinh danh \"Thương hiệu Uy tín Hàng đầu Châu Á về Trải nghiệm Khách hàng 2026\"",
-   "s": "",
-   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới trải nghiệm khách hàng. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVDJ6TGdRT2dnaDdNLUFCa1hTenhkdFVpY016YmJ3YlhUbTFrUTRMdFNDemdhMmx2ZVBqcDAyam5mY0ZZOWpqVllQaUJEZEtMVG42UXNuMk1CSkt5NU9vbnhoOUdjQVQxOUNjOE9qRXl6a08xQlFDaTduWlduQ091alZqTkhtalc5UHdDOTFXSUJNeVBoVzFMUklRY3R5U2FZcUNieEQxMUhfYTVVRWxRYmkweXdZTUplRlZwY1E3blBXLU9X?oc=5",
-   "diem": 0,
-   "binhLuan": 0,
-   "tl": "",
-   "khongPT": false,
-   "khoa": [
-    "trải nghiệm khách hàng",
-    "thương hiệu"
    ]
   },
   {
@@ -3776,25 +4034,6 @@
   },
   {
    "d": "2026-12-18",
-   "src": "Báo Dân trí",
-   "hang": "Việt Nam",
-   "g": "tin",
-   "imp": "vua",
-   "t": "Jotun được vinh danh \"Thương hiệu uy tín hàng đầu châu Á về trải nghiệm khách hàng 2026\"",
-   "s": "",
-   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới trải nghiệm khách hàng. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOek9kZ3NoZk5BTWhHTUJIdzFzYlJ1aU45WmVCeFlPSFEyTGZpU2lGM211N3BUT01QN1p4MWVwZHlITWVSdXFZcFU4UEstRUFrWDc0TERKQ2o1cUZqQnlidVRWVnR4VS1lYU4wa1FGTDJLbmVoRk9KZjFHY2sxOHMxaXlQY1BNUDZBVnA3WW9kODF2anRqQ081MjllTzMydWFpTUgwZ2FSUVEwaHRGLVhZSUR1MFNKTU9Bc3hLdUwtSWZKUVMxamRPUGhCQ09ZMzRVcE83ZjVDa0I?oc=5",
-   "diem": 0,
-   "binhLuan": 0,
-   "tl": "",
-   "khongPT": false,
-   "khoa": [
-    "trải nghiệm khách hàng",
-    "thương hiệu"
-   ]
-  },
-  {
-   "d": "2026-12-18",
    "src": "Vietnam.vn",
    "hang": "Việt Nam",
    "g": "tin",
@@ -3810,6 +4049,25 @@
    "khoa": [
     "chăm sóc khách hàng",
     "chất lượng dịch vụ"
+   ]
+  },
+  {
+   "d": "2026-12-18",
+   "src": "Báo Dân trí",
+   "hang": "Việt Nam",
+   "g": "tin",
+   "imp": "vua",
+   "t": "Jotun được vinh danh \"Thương hiệu uy tín hàng đầu châu Á về trải nghiệm khách hàng 2026\"",
+   "s": "",
+   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới trải nghiệm khách hàng. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
+   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOek9kZ3NoZk5BTWhHTUJIdzFzYlJ1aU45WmVCeFlPSFEyTGZpU2lGM211N3BUT01QN1p4MWVwZHlITWVSdXFZcFU4UEstRUFrWDc0TERKQ2o1cUZqQnlidVRWVnR4VS1lYU4wa1FGTDJLbmVoRk9KZjFHY2sxOHMxaXlQY1BNUDZBVnA3WW9kODF2anRqQ081MjllTzMydWFpTUgwZ2FSUVEwaHRGLVhZSUR1MFNKTU9Bc3hLdUwtSWZKUVMxamRPUGhCQ09ZMzRVcE83ZjVDa0I?oc=5",
+   "diem": 0,
+   "binhLuan": 0,
+   "tl": "",
+   "khongPT": false,
+   "khoa": [
+    "trải nghiệm khách hàng",
+    "thương hiệu"
    ]
   },
   {
@@ -4215,24 +4473,6 @@
   },
   {
    "d": "2026-12-17",
-   "src": "The 420.in",
-   "hang": "Tổng hợp",
-   "g": "tin",
-   "imp": "thap",
-   "t": "Microsoft 365 Outage Eases, but Full Service Recovery Remains Unconfirmed",
-   "s": "",
-   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới service recovery. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWVjhxN1FobUZ6TGxLYWw5UVV1dU5YTkJtT1lLWHQ3cHVVRjJTWjNCTHo0ajc4ZW5rNXVSRjBtRGZVaXN1MHN5enM3bzA1LXotX2EwWWhtS2owWlpheDN6cm1BeTduWGtUOWlTSHJn?oc=5",
-   "diem": 0,
-   "binhLuan": 0,
-   "tl": "",
-   "khongPT": false,
-   "khoa": [
-    "service recovery"
-   ]
-  },
-  {
-   "d": "2026-12-17",
    "src": "F&I and Showroom",
    "hang": "Tổng hợp",
    "g": "tin",
@@ -4292,46 +4532,6 @@
   },
   {
    "d": "2026-12-17",
-   "src": "Dynamic Business",
-   "hang": "Tổng hợp",
-   "g": "tin",
-   "imp": "vua",
-   "t": "AI agents will turn customer loyalty on its head: Five predictions for businesses in 2027",
-   "s": "",
-   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer loyalty. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcFZaWUV4YVFHdnV2anJIcUt5a2FGNjBubXBYTXlCSGlRdU1UTG5aNnZFWFRPZlBfd0FtbXV3RFRwZUg5MjJhUDlMU2duYktMSU1BSFY0NDQxdl9uQzZLUmFjUC1weGlUWGYyeXh6ZUt3WjV6czd1aXBHNXV3WTRnN0dnZ3BGLUF5RWFGbHJVbVQ2M3c0MTctRU1rNnAxSk1veDdybmduR0hmRVdZOHZudzhtd0pNTC0yM2xZZjg0Y2w?oc=5",
-   "diem": 0,
-   "binhLuan": 0,
-   "tl": "",
-   "khongPT": false,
-   "khoa": [
-    "customer loyalty",
-    "loyalty"
-   ]
-  },
-  {
-   "d": "2026-12-17",
-   "src": "Nasscom",
-   "hang": "Tổng hợp",
-   "g": "tin",
-   "imp": "vua",
-   "t": "The Customer Support Automation Trap: Are Organizations Trading Customer Loyalty for Cost Savings?",
-   "s": "",
-   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer support, customer loyalty. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWWJLXzhSQjR1VHNDeXRBRGNycjdVMzI1bmU3SmNpdVl4UU9ZT1l5cHhNQ2h3VFRCMDVsUjIwVlBmYU8tR21xYnluYzFfSVZKT1k1WVk3VjJobFRNYWc3Nkh5dVNhNU1tSTd6cG40dGFhM20yOGlUSzFIVy1feXBNOWlGb1BvNG13TVhsNkd5b1NEaUZwVHFJX3YwLWRJd2xsSm1UT0h1aVBJX1VELWpTdmxQYkRvTWVKX05GQWUzYzBSRkU?oc=5",
-   "diem": 0,
-   "binhLuan": 0,
-   "tl": "",
-   "khongPT": false,
-   "khoa": [
-    "customer support",
-    "customer loyalty",
-    "loyalty",
-    "automation"
-   ]
-  },
-  {
-   "d": "2026-12-17",
    "src": "Laodong.vn",
    "hang": "Việt Nam",
    "g": "tin",
@@ -4347,212 +4547,6 @@
    "khoa": [
     "trải nghiệm khách hàng",
     "thương hiệu"
-   ]
-  },
-  {
-   "d": "2026-12-17",
-   "src": "Báo Dân trí",
-   "hang": "Việt Nam",
-   "g": "tin",
-   "imp": "vua",
-   "t": "TPBank và hành trình biến trải nghiệm khách hàng thành tình yêu thương hiệu",
-   "s": "",
-   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới trải nghiệm khách hàng. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa2RLSUxBZGNwT3M3a1p4allaVzlaaUNGS2pUSFl4MmxUT1JpRVBvekNpMWFWQ012d1RVSkpQeV9uRU9MQmJ0ZDlna2RfTDF5LTZMbEhodlRZUFdqVkpxSlFwelJEVFhpUkg1N3Nvb3I3c3JlLVlCVVRaMGFwRENsdUJzNUpFTDAzdEFxbHV4UHhtV00tM3FCemtnV0Y0NWdETUxMRlhWcG1UWV9RUWdVbUUwN1dHc0NWYjlnV3RKYTVzSW5fandfREFR?oc=5",
-   "diem": 0,
-   "binhLuan": 0,
-   "tl": "",
-   "khongPT": false,
-   "khoa": [
-    "trải nghiệm khách hàng",
-    "thương hiệu"
-   ]
-  },
-  {
-   "d": "2026-12-17",
-   "src": "Báo Nông nghiệp và Môi trường",
-   "hang": "Việt Nam",
-   "g": "tin",
-   "imp": "vua",
-   "t": "SeABank 'Thương hiệu uy tín hàng đầu Châu Á về trải nghiệm khách hàng 2026'",
-   "s": "",
-   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới trải nghiệm khách hàng. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUFlpbWpoQVhGczVELUVfa1RtbEpudXJTMkZuTldJZDZaWXhCM2NrVGFuc3FNQVNwMnllcUpiVXZjdk1FY3FEQ0JxTDIwWkRmNkp1YnR4TjRkN3FKbWJrM1NKNlFjV3hoQ3hQZlZNVEFYRnNFbGRwdE14NnVBeHJqOUFOMzFkV3ZVaVNOeWlCMVhtUmFFcmZQYnBJb2pyOFVxV3luTXRQMGxLMXFwX2VROHRDelNHcndN?oc=5",
-   "diem": 0,
-   "binhLuan": 0,
-   "tl": "",
-   "khongPT": false,
-   "khoa": [
-    "trải nghiệm khách hàng",
-    "thương hiệu"
-   ]
-  },
-  {
-   "d": "2026-12-17",
-   "src": "Báo Dân trí",
-   "hang": "Việt Nam",
-   "g": "tin",
-   "imp": "vua",
-   "t": "VietinBank đạt giải “Trung tâm dịch vụ khách hàng chuyển đổi số tốt nhất Việt Nam 2026”",
-   "s": "",
-   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới dịch vụ khách hàng. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVWdZMlY3cy1tZm1CcC1EVjRPZ1d4bmZwUjVUSDdiclhRUTFuaGE0aDZVaW81S2RWY1lXemtWX1F4S3RTNWIwejlRQWZWQ2JOZ0phdV9NaEh6bGhzU3JjSktsN3ZGV2tOZ0pNS2h1aGk1NlVLOWl2UHNiQ01IZGVTQmlNX0NQS1lVdUl5VFRUWW14VEJaTDhhdV9DSFl5Y3lzNGgydDJ1eGdQOGZNOW15SEtLRnVuMERTWnFaclhCVllsUVdKeGdJQk5MSnFaS3V6Tzd3WE9xcw?oc=5",
-   "diem": 0,
-   "binhLuan": 0,
-   "tl": "",
-   "khongPT": false,
-   "khoa": [
-    "dịch vụ khách hàng",
-    "chuyển đổi số"
-   ]
-  },
-  {
-   "d": "2026-12-17",
-   "src": "Vietnam.vn",
-   "hang": "Việt Nam",
-   "g": "tin",
-   "imp": "thap",
-   "t": "Bài viết kỷ yếu 50 năm: Công ty Điện lực Đà Nẵng không ngừng “Phát huy nội lực – Đột phá tương lai” đổi mới và nâng cao chất lượng dịch vụ khách hàng",
-   "s": "",
-   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới dịch vụ khách hàng, chất lượng dịch vụ. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUW9faDcxWWRBUGtBWkUtWEU5cHBRdDlJTWtwWUN4T2xRREJYdkxBNDdLNUZweDRENEVacks0eGxnSG0yQWNIMXhzNGw5X2JaTGVWdmhwVWNfRjZXNlllZ215N1k3c3NJMW5IWG15Vm1kbmpSdmhjSzZabkUyYTlGVm9DSmlfdGM0dWNpaENTWERDazRLRkE2MUc4Vjd0N0E3QlZiTFNVR3BHVEZ3cXpVXzU1b2NoMGEtcjhmRFlnX296X0lsWWhVeEE5MFBCVlZFYV9SNDdiUHB5ajc0Q3pWUGRzSVBqbzVqNkJJT0JVWnJnOWZKLS1JYlZwcw?oc=5",
-   "diem": 0,
-   "binhLuan": 0,
-   "tl": "",
-   "khongPT": false,
-   "khoa": [
-    "dịch vụ khách hàng",
-    "chất lượng dịch vụ"
-   ]
-  },
-  {
-   "d": "2026-12-17",
-   "src": "Vietnam.vn",
-   "hang": "Việt Nam",
-   "g": "tin",
-   "imp": "thap",
-   "t": "Góp phần nâng cao chất lượng dịch vụ công cho cộng đồng người Việt tại Ulsan (Hàn Quốc)",
-   "s": "",
-   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới chất lượng dịch vụ. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbUdBQVR6bFREN25Qa1p4R0RCUDZiYXhUUWxRX1laaWhrbTFiaV9QRzJoQXZxVWJGSlJOUTBUZjdyYTJzTDdCeDBPTC0yVnNhZ2JiNmo3dHpZelNlZTc4dkp1TTZobm9mbVlUdE82V25nRXBpUjZUQTNKVWl4Yl81eEw2TkpvdlVXWUtKVnc3bWxwWFlTanUyXzdMeW1vQlA1Q0hCTVI3YkZvUEFT?oc=5",
-   "diem": 0,
-   "binhLuan": 0,
-   "tl": "",
-   "khongPT": false,
-   "khoa": [
-    "chất lượng dịch vụ"
-   ]
-  },
-  {
-   "d": "2026-12-17",
-   "src": "Vietnam.vn",
-   "hang": "Việt Nam",
-   "g": "tin",
-   "imp": "thap",
-   "t": "Công ty Điện lực Thanh Hóa: Đổi mới kinh doanh, nâng cao chất lượng dịch vụ điện",
-   "s": "",
-   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới chất lượng dịch vụ. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQW1ocW1xMnJmZjFSNklOZnRuYW5hZ0dyUDBHSTA0Tk9TNlBzQXVvbUkwLXFOdm5FN2lzQkNuV1hlaEJmVW50Ml9pWWdpUmtybHhvbTh3dVc3R0hOMkc5LUx0d1NHVlVxcVYxdHZHRXU5Z2pMNFpoeWNON2tlV3pRSW8wS3lDc2t0UEg4ZVlVUC1OSnRVR0Z1RFV3NC1UekRCYkNn?oc=5",
-   "diem": 0,
-   "binhLuan": 0,
-   "tl": "",
-   "khongPT": false,
-   "khoa": [
-    "chất lượng dịch vụ"
-   ]
-  },
-  {
-   "d": "2026-12-17",
-   "src": "Corsicana Daily Sun",
-   "hang": "Tổng hợp",
-   "g": "tin",
-   "imp": "thap",
-   "t": "ePropelled Appoints Paul Ginsburg as Vice President of Customer Success to Lead New Rapid Prototyping and Customer Engineering Initiatives",
-   "s": "",
-   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer success. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOZ0l1SjJzTkVrSElSeVdTSlc3bEVuVmJNVWN1RzhxMF85ZHJ1ZjZyblZXZGhQMnpWUXM2NUJiakE4dDNEZTRGRTNUOHJadHpUUnRtbnlKa1RTYnBPcFVUSnE2TUVMVUo3UGZYUTc2cTdkVlp4MHdzQk80ZTI0R0JKbVlEZEl5QmpqSTRvMm1TYWtiVFJqbUJPcUJsNDg1LWk3eC1USkZFbWpKdk1OMHNMOFBSTG1XZXJQSS00QS1kSGZ4TWZIWHl3UjU0NUVVcE5nWmcyOFMzaHUwdU43WkpxdFBXQ1ZhTWRLUDlEbUxRb2dyUUdscWRHUnBHMVo3MkVPbldJTFg1eGt6M25ZSFVfSmlWcWxiUEoxek1yVnA1bw?oc=5",
-   "diem": 0,
-   "binhLuan": 0,
-   "tl": "",
-   "khongPT": false,
-   "khoa": [
-    "customer success"
-   ]
-  },
-  {
-   "d": "2026-12-17",
-   "src": "Retail Customer Experience",
-   "hang": "Tổng hợp",
-   "g": "tin",
-   "imp": "vua",
-   "t": "Costco expanding its relevance, deepens customer loyalty",
-   "s": "",
-   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer experience, customer loyalty. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb21za3ctTkpoRWRXd1lYSHFqUF9yT2hYWVY4dVBGQ0MyalE5QllYOVd5em1zZnJPTm5meFRJSVlJTWdVNFJxZXFkLS02VEtrU3luMjhrM25YS1lCMHNkcGVnYTRDTmlyYjdDT2FxMkZaYV9NVlItdUIwN09YSjhZUGF4Ni13aTlIbTJCU0c3dUd0b2NSbUtSSjlOYlRCVHpoelU2VA?oc=5",
-   "diem": 0,
-   "binhLuan": 0,
-   "tl": "",
-   "khongPT": false,
-   "khoa": [
-    "customer experience",
-    "customer loyalty",
-    "loyalty",
-    "retail"
-   ]
-  },
-  {
-   "d": "2026-12-17",
-   "src": "Tạp chí Công Thương",
-   "hang": "Việt Nam",
-   "g": "tin",
-   "imp": "vua",
-   "t": "SeABank được vinh danh “Thương hiệu uy tín hàng đầu Châu Á về trải nghiệm khách hàng 2026”",
-   "s": "",
-   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới trải nghiệm khách hàng. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWXF4TVM4WWVjSnBudC04aDlpSzk2RXQ0QlFBeTJuY2pnN0g4c0ozMlFsTFRfUUFIemhNZF9nRE5FdnZUSmZ0UGk1ZC1Hb1VIRXdZQjh3a2NvVnM2S21lY0ZoRmRkYWpsV2t3M2pteDVkbEZ3R2pBcHNfYjQtU01XZXlSQjVfRHd5d2dkVDlPZWpzUmp3c2xPLVNwX2NaR21pSTNPNHk1dHBmemJBMEhnbWZMcVBPLU9MbTRjNmk5dmVOV215d2Zj?oc=5",
-   "diem": 0,
-   "binhLuan": 0,
-   "tl": "",
-   "khongPT": false,
-   "khoa": [
-    "trải nghiệm khách hàng",
-    "thương hiệu"
-   ]
-  },
-  {
-   "d": "2026-12-17",
-   "src": "Tạp chí Doanh nghiệp và Hội nhập",
-   "hang": "Việt Nam",
-   "g": "tin",
-   "imp": "thap",
-   "t": "Du lịch Tết 2027 cần tạo sức hút bằng chất lượng dịch vụ và uy tín điểm đến",
-   "s": "",
-   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới chất lượng dịch vụ. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX3JFajBMUXN3VEkzLXVWWGVSMWdNSlJwU29KN0EzOUsxcUU5OGJkQXdrRHg1SGNDdDJuMnltNXllaWd5Vmx5eTdTUXk5LWVVZUtNcWtkMjFnYy1LRlhLUVkzN2F2cHNjVzgtTnBoUXN6M0x5a3dNUTR0anVhNGhtd1hvQzI0Mk9qa01PTzVJUFdXVjdqMlBodWFtVVBxdS1fUGZCbUhGQ1JxdTNVS3NvUEpqZHVxMWYt?oc=5",
-   "diem": 0,
-   "binhLuan": 0,
-   "tl": "",
-   "khongPT": false,
-   "khoa": [
-    "chất lượng dịch vụ"
-   ]
-  },
-  {
-   "d": "2026-12-17",
-   "src": "CMSWire",
-   "hang": "Tổng hợp",
-   "g": "tin",
-   "imp": "thap",
-   "t": "Is Your Cost-Cutting Plan Quietly Hurting the Customer Experience?",
-   "s": "",
-   "w": "Tin ngành hoặc nghiên cứu mới. Liên quan tới customer experience. Bản dịch tiếng Việt sẽ có sau lần chạy phân tích tới.",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObDFBc1phVVA3bzlYOXhGNE1UY3FWRWxabXdnNEFqVmlkUmVnNGZ5aHJaR0VoRXVIZjVteFVZVnBVNlQwY3ZYenhxdmJkajJvT1FaMDA3a2NNeXlRR1VwZDBmNGEwR1VyLUhyOVlXNnZBZDZpTkJZZXg5QWwxVm9EWmdNZi1STFR2c01wV09mQTlPYjZveWJaVUpHRkVEV3lib3h1d2JxcWNsRU1JekNJ?oc=5",
-   "diem": 0,
-   "binhLuan": 0,
-   "tl": "",
-   "khongPT": false,
-   "khoa": [
-    "customer experience"
    ]
   },
   {
