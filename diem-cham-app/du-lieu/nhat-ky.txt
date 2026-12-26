@@ -7990,3 +7990,59 @@
 [2026-12-25 05:28:33] Xong. 15 tin mới, tổng 330 tin (case 90, tin 150, thảo luận 90).
 [2026-12-25 05:28:33] Tin mới nổi bật:
 [2026-12-25 05:28:33]   · Good enough for whom?
+[2026-12-26 05:15:36] Bắt đầu quét 37 nguồn
+[2026-12-26 05:15:37]   CustomerThink: 20 tin
+[2026-12-26 05:15:38]   Shep Hyken · Customer Service Blog: 12 tin
+[2026-12-26 05:15:40]   Service Design Show: 10 tin
+[2026-12-26 05:15:40]   CMSWire: 25 tin
+[2026-12-26 05:15:41]   McKinsey Insights: 50 tin
+[2026-12-26 05:15:41]   UX Collective: 10 tin
+[2026-12-26 05:15:41]   Harvard Business Review: 100 tin
+[2026-12-26 05:15:42]   MarketingProfs: 100 tin
+[2026-12-26 05:15:42]   CXL: 100 tin
+[2026-12-26 05:15:43]   CX Today: 100 tin
+[2026-12-26 05:15:43]   Google News · service marketing: 100 tin
+[2026-12-26 05:15:43]   Google News · customer experience: 100 tin
+[2026-12-26 05:15:44]   Google News · customer success: 100 tin
+[2026-12-26 05:15:44]   Google News · customer journey: 100 tin
+[2026-12-26 05:15:45]   Google News · service design: 100 tin
+[2026-12-26 05:15:45]   Google News · service recovery · service failure: 100 tin
+[2026-12-26 05:15:46]   Google News · customer delight · loyalty: 100 tin
+[2026-12-26 05:15:46]   Google News · servitization: 46 tin
+[2026-12-26 05:15:46]   Nielsen Norman Group: 20 tin
+[2026-12-26 05:16:02]     bị chặn tốc độ (429), nghỉ 15s rồi thử lại
+[2026-12-26 05:16:30]   arXiv · customer experience: 20 tin
+[2026-12-26 05:16:55]   arXiv · service design · customer service: LỖI — This operation was aborted
+[2026-12-26 05:16:56]   Google News VN · trải nghiệm khách hàng: 100 tin
+[2026-12-26 05:16:56]   Google News VN · chăm sóc & dịch vụ khách hàng: 100 tin
+[2026-12-26 05:16:56]   Google News VN · giữ chân khách hàng: 93 tin
+[2026-12-26 05:16:57]   Google News VN · chất lượng dịch vụ: 100 tin
+[2026-12-26 05:16:57]   Reddit · r/CustomerExperience: LỖI — HTTP 404
+[2026-12-26 05:17:17]   Reddit · r/CustomerSuccess: LỖI — HTTP 404
+[2026-12-26 05:17:37]     bị chặn tốc độ (429), nghỉ 25s rồi thử lại
+[2026-12-26 05:18:02]   Reddit · r/marketing: LỖI — HTTP 404
+[2026-12-26 05:18:02]     bị chặn tốc độ (429), nghỉ 25s rồi thử lại
+[2026-12-26 05:18:27]     bị chặn tốc độ (429), nghỉ 50s rồi thử lại
+[2026-12-26 05:19:17]   Reddit · r/SaaS: LỖI — HTTP 404
+[2026-12-26 05:19:17]     bị chặn tốc độ (429), nghỉ 25s rồi thử lại
+[2026-12-26 05:19:42]     bị chặn tốc độ (429), nghỉ 50s rồi thử lại
+[2026-12-26 05:20:32]   Reddit · r/smallbusiness: LỖI — HTTP 404
+[2026-12-26 05:20:32]     bị chặn tốc độ (429), nghỉ 25s rồi thử lại
+[2026-12-26 05:20:57]     bị chặn tốc độ (429), nghỉ 50s rồi thử lại
+[2026-12-26 05:21:47]   Reddit · r/Entrepreneur: LỖI — HTTP 404
+[2026-12-26 05:21:48]     bị chặn tốc độ (429), nghỉ 25s rồi thử lại
+[2026-12-26 05:22:13]   Reddit · r/ProductManagement: LỖI — HTTP 404
+[2026-12-26 05:22:13]     bị chặn tốc độ (429), nghỉ 25s rồi thử lại
+[2026-12-26 05:22:38]     bị chặn tốc độ (429), nghỉ 50s rồi thử lại
+[2026-12-26 05:23:28]   Reddit · r/UXDesign: LỖI — HTTP 404
+[2026-12-26 05:23:28]   Hacker News · customer service: 8 tin
+[2026-12-26 05:23:28]   Hacker News · customer support: 7 tin
+[2026-12-26 05:23:29]   Hacker News · customer experience: đọc được nhưng không thấy tin nào
+[2026-12-26 05:23:29]   Hacker News · churn · retention · refund: đọc được nhưng không thấy tin nào
+[2026-12-26 05:23:29] Dịch qua hàm nền https://diem-cham.netlify.app/.netlify/functions/phan-tich. Còn 330 bài chưa dịch, lần này làm tối đa 60.
+[2026-12-26 05:25:42] Dừng bước dịch: 8 bài liên tiếp không xong. Lỗi cuối: api
+[2026-12-26 05:25:42]   Chưa đặt ANTHROPIC_API_KEY ở máy, mà hàm nền trên Netlify cũng chưa trả lời. Xem HUONG-DAN.md mục 5.
+[2026-12-26 05:25:42] SSR: đã chèn 30 tin tĩnh vào index.html.
+[2026-12-26 05:25:42] Xong. 11 tin mới, tổng 330 tin (case 90, tin 150, thảo luận 90).
+[2026-12-26 05:25:42] Tin mới nổi bật:
+[2026-12-26 05:25:42]   · Human-led is a losing brand
